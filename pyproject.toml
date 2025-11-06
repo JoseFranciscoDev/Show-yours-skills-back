@@ -1,0 +1,14 @@
+[project]
+name = "posso-faltar"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "fastapi[standard]>=0.120.4",
+    "mypy>=1.18.2",
+    "pydantic-settings>=2.11.0",
+    "ruff>=0.14.3",
+    "sqlalchemy>=2.0.44",
+]
